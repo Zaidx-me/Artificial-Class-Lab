@@ -51,7 +51,7 @@ Artificial-Class-Lab/
 │   │   ├── README.md         ← Explanatory guide → links to manual + all scripts
 │   │   ├── Lab 8.pdf         ← Lab 8 manual
 │   │   └── 01_greedy_best_first.py … 03_eight_puzzle.py
-│   ├── Lab09/                ← Lab 9: Minimax & Alpha-Beta Pruning
+│   ├── Lab9/                ← Lab 9: Minimax & Alpha-Beta Pruning
 │   │   ├── README.md         ← Explanatory guide → links to manual + scripts
 │   │   ├── Lab9.pdf          ← Lab 9 manual
 │   │   └── Task_1.py, Task_2.py
@@ -96,7 +96,7 @@ Artificial-Class-Lab/
 | **Lab 6** | DFS (graphs & trees), stack-based traversal, goal search | [Read](labs/Lab6/README.md) | [View](labs/Lab6/Lab%206.pdf) | [Run](labs/Lab6/README.md#how-to-run) | Complete |
 | **Lab 7** | DLS, IDDFS, depth limits, DFS vs BFS trade-offs | [Read](labs/Lab7/README.md) | [View](labs/Lab7/Lab07.pdf) | [Run](labs/Lab7/README.md#how-to-run) | Complete |
 | **Lab 8** | Greedy best first search, A\* search, heuristics, 8-puzzle | [Read](labs/Lab8/README.md) | [View](labs/Lab8/Lab%208.pdf) | [Run](labs/Lab8/README.md#how-to-run) | Complete |
-| **Lab 9** | Minimax, alpha-beta pruning, adversarial game-tree search | [Read](labs/Lab09/README.md) | [View](labs/Lab09/Lab9.pdf) | [Run](labs/Lab09/README.md#how-to-run) | Complete |
+| **Lab 9** | Minimax, alpha-beta pruning, adversarial game-tree search | [Read](labs/Lab9/README.md) | [View](labs/Lab9/Lab9.pdf) | [Run](labs/Lab9/README.md#how-to-run) | Complete |
 | **Lab 10** | Linear regression, cost function, gradient descent, CSV dataset | [Read](labs/Lab10/README.md) | [View](labs/Lab10/Lab%2010.pdf) | [Run](labs/Lab10/README.md#how-to-run) | Complete |
 | **Lab 11** | Logistic regression, sigmoid, classification, regularization | [Read](labs/Lab11/README.md) | — | [Run](labs/Lab11/README.md#how-to-run) | Complete |
 | **Lab 12** | Neural networks, dense layers, forward pass, digit recognition | [Read](labs/Lab12/README.md) | [View](labs/Lab12/Lab12.pdf) | [Run](labs/Lab12/README.md#how-to-run) | Complete |

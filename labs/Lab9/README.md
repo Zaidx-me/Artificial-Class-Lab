@@ -102,7 +102,7 @@ Optimal value: 5
 ## How to Run
 
 ```bash
-cd Lab09
+cd Lab9
 python3 Task_1.py
 python3 Task_2.py
 ```
