@@ -47,10 +47,27 @@ Artificial-Class-Lab/
 │   │   ├── README.md         ← Explanatory guide → links to manual + all scripts
 │   │   ├── Lab07.pdf         ← Lab 7 manual
 │   │   └── 01_dls.py … 02_iddfs.py
-│   └── Lab8/                 ← Lab 8: Greedy Best First & A* Search
-│       ├── README.md         ← Explanatory guide → links to manual + all scripts
-│       ├── Lab 8.pdf         ← Lab 8 manual
-│       └── 01_greedy_best_first.py … 03_eight_puzzle.py
+│   ├── Lab8/                 ← Lab 8: Greedy Best First & A* Search
+│   │   ├── README.md         ← Explanatory guide → links to manual + all scripts
+│   │   ├── Lab 8.pdf         ← Lab 8 manual
+│   │   └── 01_greedy_best_first.py … 03_eight_puzzle.py
+│   ├── Lab09/                ← Lab 9: Minimax & Alpha-Beta Pruning
+│   │   ├── README.md         ← Explanatory guide → links to manual + scripts
+│   │   ├── Lab9.pdf          ← Lab 9 manual
+│   │   └── Task_1.py, Task_2.py
+│   ├── Lab10/                ← Lab 10: Linear Regression
+│   │   ├── README.md         ← Explanatory guide → links to manual + scripts
+│   │   ├── Lab 10.pdf        ← Lab 10 manual
+│   │   ├── LR.py, LR_lab10_original.py
+│   │   └── student_study_habits_ai_impact.csv
+│   ├── Lab11/                ← Lab 11: Logistic Regression
+│   │   ├── README.md         ← Explanatory guide → links to scripts/data
+│   │   ├── tsk01.py
+│   │   └── student_study_habits_ai_impact.csv
+│   └── Lab12/                ← Lab 12: Neural Networks (Digit Recognition)
+│       ├── README.md         ← Explanatory guide → links to manual + script
+│       ├── Lab12.pdf         ← Lab 12 manual
+│       └── task.py
 │
 ├── assignments/              ← Assignments
 │   └── assignment_01/        ← Assignment 1: Benchmarking 10 AI Coding IDEs
@@ -79,7 +96,10 @@ Artificial-Class-Lab/
 | **Lab 6** | DFS (graphs & trees), stack-based traversal, goal search | [Read](labs/Lab6/README.md) | [View](labs/Lab6/Lab%206.pdf) | [Run](labs/Lab6/README.md#how-to-run) | Complete |
 | **Lab 7** | DLS, IDDFS, depth limits, DFS vs BFS trade-offs | [Read](labs/Lab7/README.md) | [View](labs/Lab7/Lab07.pdf) | [Run](labs/Lab7/README.md#how-to-run) | Complete |
 | **Lab 8** | Greedy best first search, A\* search, heuristics, 8-puzzle | [Read](labs/Lab8/README.md) | [View](labs/Lab8/Lab%208.pdf) | [Run](labs/Lab8/README.md#how-to-run) | Complete |
-| **Lab 9** | *To be assigned* | — | — | — | Pending |
+| **Lab 9** | Minimax, alpha-beta pruning, adversarial game-tree search | [Read](labs/Lab09/README.md) | [View](labs/Lab09/Lab9.pdf) | [Run](labs/Lab09/README.md#how-to-run) | Complete |
+| **Lab 10** | Linear regression, cost function, gradient descent, CSV dataset | [Read](labs/Lab10/README.md) | [View](labs/Lab10/Lab%2010.pdf) | [Run](labs/Lab10/README.md#how-to-run) | Complete |
+| **Lab 11** | Logistic regression, sigmoid, classification, regularization | [Read](labs/Lab11/README.md) | — | [Run](labs/Lab11/README.md#how-to-run) | Complete |
+| **Lab 12** | Neural networks, dense layers, forward pass, digit recognition | [Read](labs/Lab12/README.md) | [View](labs/Lab12/Lab12.pdf) | [Run](labs/Lab12/README.md#how-to-run) | Complete |
 
 > **Pattern:** Every new lab folder follows the same structure — `README.md` (explanation), `manual.md` (manual), and numbered `NN_topic.py` scripts.
 
